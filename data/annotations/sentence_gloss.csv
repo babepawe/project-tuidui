@@ -1,0 +1,77 @@
+﻿sentence_class_id,sentence_id,gloss_sequence_id,gloss_th,sentence_en
+0,กรุงเทพ_var_1__ฉัน_var_1__เที่ยว_var_1__ชอบ_var_1,กรุงเทพ_var_1 ฉัน_var_1 เที่ยว_var_1 ชอบ_var_1,กรุงเทพ ฉัน เที่ยว ชอบ,I like traveling to Bangkok.
+1,กรุงเทพ_var_1__ฉัน_var_2__เที่ยว_var_1__ชอบ_var_1,กรุงเทพ_var_1 ฉัน_var_2 เที่ยว_var_1 ชอบ_var_1,กรุงเทพ ฉัน เที่ยว ชอบ,I like traveling to Bangkok.
+2,กรุงเทพ_var_1__น้อง_var_1__เที่ยว_var_1__ชอบ_var_1,กรุงเทพ_var_1 น้อง_var_1 เที่ยว_var_1 ชอบ_var_1,กรุงเทพ น้อง เที่ยว ชอบ,Younger sibling likes traveling to Bangkok.
+3,กรุงเทพ_var_1__พี่_var_1__เที่ยว_var_1__ชอบ_var_1,กรุงเทพ_var_1 พี่_var_1 เที่ยว_var_1 ชอบ_var_1,กรุงเทพ พี่ เที่ยว ชอบ,Older sibling likes traveling to Bangkok.
+4,กรุงเทพ_var_1__ยาย_var_1__เที่ยว_var_1__ชอบ_var_1,กรุงเทพ_var_1 ยาย_var_1 เที่ยว_var_1 ชอบ_var_1,กรุงเทพ ยาย เที่ยว ชอบ,Grandmother likes traveling to Bangkok.
+5,กรุงเทพ_var_1__แฟน_var_1__เที่ยว_var_1__ชอบ_var_1,กรุงเทพ_var_1 แฟน_var_1 เที่ยว_var_1 ชอบ_var_1,กรุงเทพ แฟน เที่ยว ชอบ,My partner likes traveling to Bangkok.
+6,กรุงเทพ_var_1__แม่_var_1__เที่ยว_var_1__ชอบ_var_1,กรุงเทพ_var_1 แม่_var_1 เที่ยว_var_1 ชอบ_var_1,กรุงเทพ แม่ เที่ยว ชอบ,Mother likes traveling to Bangkok.
+7,ขนมปัง_var_1__คุณ_var_1__กิน_var_1,ขนมปัง_var_1 คุณ_var_1 กิน_var_1,ขนมปัง คุณ กิน,You eat bread.
+8,ขนมปัง_var_1__ฉัน_var_1__กิน_var_1,ขนมปัง_var_1 ฉัน_var_1 กิน_var_1,ขนมปัง ฉัน กิน,I eat bread.
+9,ขนมปัง_var_1__ฉัน_var_2__กิน_var_1,ขนมปัง_var_1 ฉัน_var_2 กิน_var_1,ขนมปัง ฉัน กิน,I eat bread.
+10,ขนมปัง_var_1__น้อง_var_1__กิน_var_1,ขนมปัง_var_1 น้อง_var_1 กิน_var_1,ขนมปัง น้อง กิน,Younger sibling eats bread.
+11,ขนมปัง_var_1__พี่_var_1__กิน_var_1,ขนมปัง_var_1 พี่_var_1 กิน_var_1,ขนมปัง พี่ กิน,Older sibling eats bread.
+12,ขนมปัง_var_1__ยาย_var_1__กิน_var_1,ขนมปัง_var_1 ยาย_var_1 กิน_var_1,ขนมปัง ยาย กิน,Grandmother eats bread.
+13,ขนมปัง_var_1__แฟน_var_1__กิน_var_1,ขนมปัง_var_1 แฟน_var_1 กิน_var_1,ขนมปัง แฟน กิน,My partner eats bread.
+14,ขนมปัง_var_1__แมว_var_1__กิน_var_1,ขนมปัง_var_1 แมว_var_1 กิน_var_1,ขนมปัง แมว กิน,The cat eats bread.
+15,ขนมปัง_var_1__แม่_var_1__กิน_var_1,ขนมปัง_var_1 แม่_var_1 กิน_var_1,ขนมปัง แม่ กิน,Mother eats bread.
+16,ขอบคุณ_เปิดมือสองข้าง__ฉัน_var_1__สบายดี_var_1,ขอบคุณ_เปิดมือสองข้าง ฉัน_var_1 สบายดี_var_1,ขอบคุณ ฉัน สบายดี,"Thank you, I am fine."
+17,ขอบคุณ_เปิดมือสองข้าง__ฉัน_var_2__สบายดี_var_1,ขอบคุณ_เปิดมือสองข้าง ฉัน_var_2 สบายดี_var_1,ขอบคุณ ฉัน สบายดี,"Thank you, I am fine."
+18,ขอโทษ_อายุเท่ากันหรือน้อยกว่า__ฉัน_var_1__ข้าว_var_1__กิน_var_1__ไป_var_2,ขอโทษ_อายุเท่ากันหรือน้อยกว่า ฉัน_var_1 ข้าว_var_1 กิน_var_1 ไป_var_2,ขอโทษ ฉัน ข้าว กิน ไป,"Excuse me, I am going to eat."
+19,ขอโทษ_อายุเท่ากันหรือน้อยกว่า__ฉัน_var_1__หูหนวก_var_2,ขอโทษ_อายุเท่ากันหรือน้อยกว่า ฉัน_var_1 หูหนวก_var_2,ขอโทษ ฉัน หูหนวก,"Sorry, I am deaf."
+20,ขอโทษ_อายุเท่ากันหรือน้อยกว่า__ฉัน_var_2__ข้าว_var_1__กิน_var_1__ไป_var_2,ขอโทษ_อายุเท่ากันหรือน้อยกว่า ฉัน_var_2 ข้าว_var_1 กิน_var_1 ไป_var_2,ขอโทษ ฉัน ข้าว กิน ไป,"Excuse me, I am going to eat."
+21,ขอโทษ_อายุเท่ากันหรือน้อยกว่า__ฉัน_var_2__หูหนวก_var_2,ขอโทษ_อายุเท่ากันหรือน้อยกว่า ฉัน_var_2 หูหนวก_var_2,ขอโทษ ฉัน หูหนวก,"Sorry, I am deaf."
+22,คุณ_var_1__ข้าว_var_1__กิน_var_1,คุณ_var_1 ข้าว_var_1 กิน_var_1,คุณ ข้าว กิน,You eat rice.
+23,คุณ_var_1__ฉัน_var_1__แต่งงาน_var_1,คุณ_var_1 ฉัน_var_1 แต่งงาน_var_1,คุณ ฉัน แต่งงาน,Will you marry me? / You marry me.
+24,คุณ_var_1__ฉัน_var_1__แฟน_var_1,คุณ_var_1 ฉัน_var_1 แฟน_var_1,คุณ ฉัน แฟน,Are you my partner? / You are my partner.
+25,คุณ_var_1__ฉัน_var_2__แต่งงาน_var_1,คุณ_var_1 ฉัน_var_2 แต่งงาน_var_1,คุณ ฉัน แต่งงาน,Will you marry me? / You marry me.
+26,คุณ_var_1__ฉัน_var_2__แฟน_var_1,คุณ_var_1 ฉัน_var_2 แฟน_var_1,คุณ ฉัน แฟน,Are you my partner? / You are my partner.
+27,คุณ_var_1__ชื่อ_var_1__อะไร_var_1,คุณ_var_1 ชื่อ_var_1 อะไร_var_1,คุณ ชื่อ อะไร,What is your name?
+28,คุณ_var_1__เกิด_var_2__ที่ไหน_var_1,คุณ_var_1 เกิด_var_2 ที่ไหน_var_1,คุณ เกิด ที่ไหน,Where were you born?
+29,คุณ_var_1__เกิด_var_2__หูหนวก_var_2,คุณ_var_1 เกิด_var_2 หูหนวก_var_2,คุณ เกิด หูหนวก,You were born deaf.
+30,คุณ_var_1__ไป_var_2__ที่ไหน_var_1,คุณ_var_1 ไป_var_2 ที่ไหน_var_1,คุณ ไป ที่ไหน,You Go Where
+31,ฉัน_var_1__ข้าว_var_1__กิน_var_1,ฉัน_var_1 ข้าว_var_1 กิน_var_1,ฉัน ข้าว กิน,I eat rice.
+32,ฉัน_var_1__ชื่อ_var_1__แมว_var_1,ฉัน_var_1 ชื่อ_var_1 แมว_var_1,ฉัน ชื่อ แมว,I / Me Name Cat
+33,ฉัน_var_1__เกิด_var_2__หูหนวก_var_2,ฉัน_var_1 เกิด_var_2 หูหนวก_var_2,ฉัน เกิด หูหนวก,I was born deaf.
+34,ฉัน_var_2__ข้าว_var_1__กิน_var_1,ฉัน_var_2 ข้าว_var_1 กิน_var_1,ฉัน ข้าว กิน,I eat rice.
+35,ฉัน_var_2__ชื่อ_var_1__แมว_var_1,ฉัน_var_2 ชื่อ_var_1 แมว_var_1,ฉัน ชื่อ แมว,I / Me Name Cat
+36,ฉัน_var_2__เกิด_var_2__หูหนวก_var_2,ฉัน_var_2 เกิด_var_2 หูหนวก_var_2,ฉัน เกิด หูหนวก,I was born deaf.
+37,น้อง_var_1__ข้าว_var_1__กิน_var_1,น้อง_var_1 ข้าว_var_1 กิน_var_1,น้อง ข้าว กิน,Younger sibling eats rice.
+38,น้อง_var_1__เกิด_var_2__หูหนวก_var_2,น้อง_var_1 เกิด_var_2 หูหนวก_var_2,น้อง เกิด หูหนวก,Younger sibling was born deaf.
+39,พรุ่งนี้_var_1__คุณ_var_1__ข้าว_var_1__กิน_var_1__ไป_var_2__ที่ไหน_var_1,พรุ่งนี้_var_1 คุณ_var_1 ข้าว_var_1 กิน_var_1 ไป_var_2 ที่ไหน_var_1,พรุ่งนี้ คุณ ข้าว กิน ไป ที่ไหน,Where are you going to eat tomorrow?
+40,พี่_var_1__ข้าว_var_1__กิน_var_1,พี่_var_1 ข้าว_var_1 กิน_var_1,พี่ ข้าว กิน,Older sibling eats rice.
+41,พี่_var_1__เกิด_var_2__หูหนวก_var_2,พี่_var_1 เกิด_var_2 หูหนวก_var_2,พี่ เกิด หูหนวก,Older sibling was born deaf.
+42,ภาษามือ_var_1__คุณ_var_1__เรียน_var_1,ภาษามือ_var_1 คุณ_var_1 เรียน_var_1,ภาษามือ คุณ เรียน,You learn sign language.
+43,ภาษามือ_var_1__คุณ_var_1__เรียน_var_1__ชอบ_var_1,ภาษามือ_var_1 คุณ_var_1 เรียน_var_1 ชอบ_var_1,ภาษามือ คุณ เรียน ชอบ,You like learning sign language.
+44,ภาษามือ_var_1__ฉัน_var_1__เรียน_var_1,ภาษามือ_var_1 ฉัน_var_1 เรียน_var_1,ภาษามือ ฉัน เรียน,I learn sign language.
+45,ภาษามือ_var_1__ฉัน_var_1__เรียน_var_1__ชอบ_var_1,ภาษามือ_var_1 ฉัน_var_1 เรียน_var_1 ชอบ_var_1,ภาษามือ ฉัน เรียน ชอบ,I like learning sign language.
+46,ภาษามือ_var_1__ฉัน_var_2__เรียน_var_1,ภาษามือ_var_1 ฉัน_var_2 เรียน_var_1,ภาษามือ ฉัน เรียน,I learn sign language.
+47,ภาษามือ_var_1__ฉัน_var_2__เรียน_var_1__ชอบ_var_1,ภาษามือ_var_1 ฉัน_var_2 เรียน_var_1 ชอบ_var_1,ภาษามือ ฉัน เรียน ชอบ,I like learning sign language.
+48,ภาษามือ_var_1__น้อง_var_1__เรียน_var_1,ภาษามือ_var_1 น้อง_var_1 เรียน_var_1,ภาษามือ น้อง เรียน,Younger sibling learns sign language.
+49,ภาษามือ_var_1__น้อง_var_1__เรียน_var_1__ชอบ_var_1,ภาษามือ_var_1 น้อง_var_1 เรียน_var_1 ชอบ_var_1,ภาษามือ น้อง เรียน ชอบ,Younger sibling likes learning sign language.
+50,ภาษามือ_var_1__พี่_var_1__เรียน_var_1,ภาษามือ_var_1 พี่_var_1 เรียน_var_1,ภาษามือ พี่ เรียน,Older sibling learns sign language.
+51,ภาษามือ_var_1__พี่_var_1__เรียน_var_1__ชอบ_var_1,ภาษามือ_var_1 พี่_var_1 เรียน_var_1 ชอบ_var_1,ภาษามือ พี่ เรียน ชอบ,Older sibling likes learning sign language.
+52,ภาษามือ_var_1__ยาย_var_1__เรียน_var_1,ภาษามือ_var_1 ยาย_var_1 เรียน_var_1,ภาษามือ ยาย เรียน,Grandmother learns sign language.
+53,ภาษามือ_var_1__ยาย_var_1__เรียน_var_1__ชอบ_var_1,ภาษามือ_var_1 ยาย_var_1 เรียน_var_1 ชอบ_var_1,ภาษามือ ยาย เรียน ชอบ,Grandmother likes learning sign language.
+54,ภาษามือ_var_1__แฟน_var_1__เรียน_var_1,ภาษามือ_var_1 แฟน_var_1 เรียน_var_1,ภาษามือ แฟน เรียน,My partner learns sign language.
+55,ภาษามือ_var_1__แฟน_var_1__เรียน_var_1__ชอบ_var_1,ภาษามือ_var_1 แฟน_var_1 เรียน_var_1 ชอบ_var_1,ภาษามือ แฟน เรียน ชอบ,My partner likes learning sign language.
+56,ภาษามือ_var_1__แม่_var_1__เรียน_var_1,ภาษามือ_var_1 แม่_var_1 เรียน_var_1,ภาษามือ แม่ เรียน,Mother learns sign language.
+57,ภาษามือ_var_1__แม่_var_1__เรียน_var_1__ชอบ_var_1,ภาษามือ_var_1 แม่_var_1 เรียน_var_1 ชอบ_var_1,ภาษามือ แม่ เรียน ชอบ,Mother likes learning sign language.
+58,ยาย_var_1__ข้าว_var_1__กิน_var_1,ยาย_var_1 ข้าว_var_1 กิน_var_1,ยาย ข้าว กิน,Grandmother eats rice.
+59,ยาย_var_1__เกิด_var_2__หูหนวก_var_2,ยาย_var_1 เกิด_var_2 หูหนวก_var_2,ยาย เกิด หูหนวก,Grandmother was born deaf.
+60,วันนี้_var_1__คุณ_var_1__ข้าว_var_1__กิน_var_1__ไป_var_2__ที่ไหน_var_1,วันนี้_var_1 คุณ_var_1 ข้าว_var_1 กิน_var_1 ไป_var_2 ที่ไหน_var_1,วันนี้ คุณ ข้าว กิน ไป ที่ไหน,Today You Rice / Meal Eat Go Where
+61,สวัสดี_อายุเท่ากันหรือน้อยกว่า__ฉัน_var_1__สบายดี_var_1,สวัสดี_อายุเท่ากันหรือน้อยกว่า ฉัน_var_1 สบายดี_var_1,สวัสดี ฉัน สบายดี,"Hello, I am fine."
+62,สวัสดี_อายุเท่ากันหรือน้อยกว่า__ฉัน_var_2__สบายดี_var_1,สวัสดี_อายุเท่ากันหรือน้อยกว่า ฉัน_var_2 สบายดี_var_1,สวัสดี ฉัน สบายดี,"Hello, I am fine."
+63,แฟน_var_1__ข้าว_var_1__กิน_var_1,แฟน_var_1 ข้าว_var_1 กิน_var_1,แฟน ข้าว กิน,My partner eats rice.
+64,แฟน_var_1__เกิด_var_2__หูหนวก_var_2,แฟน_var_1 เกิด_var_2 หูหนวก_var_2,แฟน เกิด หูหนวก,My partner was born deaf.
+65,แม่_var_1__ข้าว_var_1__กิน_var_1,แม่_var_1 ข้าว_var_1 กิน_var_1,แม่ ข้าว กิน,Mother eats rice.
+66,แม่_var_1__เกิด_var_2__หูหนวก_var_2,แม่_var_1 เกิด_var_2 หูหนวก_var_2,แม่ เกิด หูหนวก,Mother was born deaf.
+67,ไข่_var_2__คุณ_var_1__กิน_var_1__ชอบ_var_1,ไข่_var_2 คุณ_var_1 กิน_var_1 ชอบ_var_1,ไข่ คุณ กิน ชอบ,You like eating eggs.
+68,ไข่_var_2__ฉัน_var_1__กิน_var_1__ชอบ_var_1,ไข่_var_2 ฉัน_var_1 กิน_var_1 ชอบ_var_1,ไข่ ฉัน กิน ชอบ,I like eating eggs.
+69,ไข่_var_2__ฉัน_var_2__กิน_var_1__ชอบ_var_1,ไข่_var_2 ฉัน_var_2 กิน_var_1 ชอบ_var_1,ไข่ ฉัน กิน ชอบ,I like eating eggs.
+70,ไข่_var_2__น้อง_var_1__กิน_var_1__ชอบ_var_1,ไข่_var_2 น้อง_var_1 กิน_var_1 ชอบ_var_1,ไข่ น้อง กิน ชอบ,Younger sibling likes eating eggs.
+71,ไข่_var_2__พี่_var_1__กิน_var_1__ชอบ_var_1,ไข่_var_2 พี่_var_1 กิน_var_1 ชอบ_var_1,ไข่ พี่ กิน ชอบ,Older sibling likes eating eggs.
+72,ไข่_var_2__ยาย_var_1__กิน_var_1__ชอบ_var_1,ไข่_var_2 ยาย_var_1 กิน_var_1 ชอบ_var_1,ไข่ ยาย กิน ชอบ,Grandmother likes eating eggs.
+73,ไข่_var_2__แฟน_var_1__กิน_var_1__ชอบ_var_1,ไข่_var_2 แฟน_var_1 กิน_var_1 ชอบ_var_1,ไข่ แฟน กิน ชอบ,My partner likes eating eggs.
+74,ไข่_var_2__แมว_var_1__กิน_var_1__ชอบ_var_1,ไข่_var_2 แมว_var_1 กิน_var_1 ชอบ_var_1,ไข่ แมว กิน ชอบ,The cat likes eating eggs.
+75,ไข่_var_2__แม่_var_1__กิน_var_1__ชอบ_var_1,ไข่_var_2 แม่_var_1 กิน_var_1 ชอบ_var_1,ไข่ แม่ กิน ชอบ,Mother likes eating eggs.

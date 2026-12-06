@@ -1,0 +1,53 @@
+﻿class_id,sign_id,sign_th,sign_en
+0,null_act,ไม่มีท่าทาง,No sign (Rest / Transition)
+1,กรุงเทพ_var_1,กรุงเทพ,Bangkok
+2,กลัว_var_1,กลัว,Scared / Afraid
+3,กิน_var_1,กิน,Eat
+4,ขนมปัง_var_1,ขนมปัง,Bread
+5,ขอบคุณ_เปิดมือสองข้าง,ขอบคุณ,Thank you
+6,ขอโทษ_อายุเท่ากันหรือน้อยกว่า,ขอโทษ,Sorry
+7,ข้าว_var_1,ข้าว,Rice / Meal
+8,คุณ_var_1,คุณ,You
+9,ง่วง_var_1,ง่วง,Sleepy
+10,ฉัน_var_1,ฉัน,I / Me
+11,ฉัน_var_2,ฉัน (สนิท),I / Me (informal)
+12,ชอบ_var_1,ชอบ,Like
+13,ชื่อ_var_1,ชื่อ,Name
+14,ดี_var_1,ดี,Good
+15,ด้วยกัน_var_1,ด้วยกัน,Together
+16,ตลาด_var_4,ตลาด,Market
+17,ถาม_ทำท่ามือถามไปยังผู้นั้น,ถาม,Ask
+18,ทำงาน_var_2,ทำงาน,Work
+19,ทำไม_var_1,ทำไม,Why
+20,ที่ไหน_var_1,ที่ไหน,Where
+21,น้อง_var_1,น้อง,Younger sibling
+22,บ้าน_var_1,บ้าน,Home / House
+23,พรุ่งนี้_var_1,พรุ่งนี้,Tomorrow
+24,พี่_var_1,พี่,Older sibling
+25,ภาษามือ_var_1,ภาษามือ,Sign language
+26,ยาย_var_1,ยาย,Grandmother
+27,ร้อน_สองมือ,ร้อน,Hot
+28,วันนี้_var_1,วันนี้,Today
+29,วันหยุด_var_1,วันหยุด,Holiday / Weekend
+30,สบายดี_var_1,สบายดี,Fine / Well
+31,สวัสดี_อายุเท่ากันหรือน้อยกว่า,สวัสดี,Hello / Hi
+32,หูหนวก_var_2,หูหนวก,Deaf
+33,อยู่บ้าน_var_1,อยู่บ้าน,Stay home
+34,อย่า_var_1,อย่า,Don't
+35,อะไร_var_1,อะไร,What
+36,เกิด_var_2,เกิด,Born
+37,เช้า_var_1,เช้า,Morning
+38,เที่ยว_var_1,เที่ยว,Travel / Hang out
+39,เรียก_var_1,เรียก,Call
+40,เรียน_var_1,เรียน,Study / Learn
+41,เหงา_var_1,เหงา,Lonely
+42,เหนื่อย_var_1,เหนื่อย,Tired
+43,แต่งงาน_var_1,แต่งงาน,Marry
+44,แฟน_var_1,แฟน,Boyfriend / Girlfriend
+45,แมว_var_1,แมว,Cat
+46,แม่_var_1,แม่,Mother
+47,โกรธ_var_1,โกรธ,Angry
+48,โรงเรียน_var_1,โรงเรียน,School
+49,โสด_var_1,โสด,Single
+50,ไข่_var_2,ไข่,Egg
+51,ไป_var_2,ไป,Go
