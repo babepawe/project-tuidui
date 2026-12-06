@@ -1,0 +1,19 @@
+# บล็อกไฟล์วิดีโอและไฟล์บีบอัดขนาดใหญ่ทั้งหมด (ห้ามขึ้น Git เด็ดขาด)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.tar.gz
+*.rar
+
+# บล็อกไฟล์วิดีโอในโฟลเดอร์ raw แต่ยังเก็บโครงสร้างโฟลเดอร์เปล่าไว้ให้ทีม
+data/raw/*
+!data/raw/.gitkeep
+
+# ไฟล์ระบบและ Cache ของ Python
+.DS_Store
+Thumbs.db
+__pycache__/
+*.ipynb_checkpoints
+.venv/
